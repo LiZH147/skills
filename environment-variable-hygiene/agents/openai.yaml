@@ -1,0 +1,3 @@
+interface:
+  display_name: "Environment Variable Hygiene"
+  short_description: "Scope, isolate, and restore environment changes"
