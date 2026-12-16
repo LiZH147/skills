@@ -1,0 +1,3 @@
+interface:
+  display_name: "Windows Integrity Label Diagnostics"
+  short_description: "Trace and repair Windows integrity labels"
